@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane id="AnchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="845.0" prefWidth="1197.0" xmlns:fx="http://javafx.com/fxml" fx:controller="de.heimbuchner.piper.PiperDiagramTestController">
+  <children>
+    <MenuBar prefWidth="600.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+      <menus>
+        <Menu mnemonicParsing="false" text="File">
+          <items>
+            <MenuItem mnemonicParsing="false" text="Close" />
+          </items>
+        </Menu>
+        <Menu mnemonicParsing="false" text="Help">
+          <items>
+            <MenuItem mnemonicParsing="false" text="About" />
+          </items>
+        </Menu>
+      </menus>
+    </MenuBar>
+    <SplitPane dividerPositions="0.27866108786610877" focusTraversable="true" prefHeight="376.0" prefWidth="600.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="24.0">
+      <items>
+        <AnchorPane maxWidth="330.0" minHeight="0.0" minWidth="0.0" prefWidth="330.0">
+          <children>
+            <ScrollPane prefHeight="765.0" prefWidth="299.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="-1.0" AnchorPane.rightAnchor="-1.0" AnchorPane.topAnchor="0.0">
+              <content>
+                <AnchorPane id="Content" minHeight="0.0" minWidth="0.0" prefWidth="297.0">
+                  <children>
+                    <VBox id="VBox" alignment="CENTER" prefWidth="309.0" spacing="7.0" AnchorPane.leftAnchor="7.0" AnchorPane.rightAnchor="-19.0" AnchorPane.topAnchor="7.0">
+                      <children>
+                        <StackPane id="testsep" fx:id="sep_DiagramBorder" maxWidth="1.7976931348623157E308" prefHeight="16.0" />
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Show axis labels" />
+                            <CheckBox fx:id="showAxisLabel" mnemonicParsing="false" selected="true" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Label offset" />
+                            <Slider fx:id="labelOffset" max="0.1" value="0.03" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Border width" />
+                            <Slider fx:id="borderValue" majorTickUnit="0.1" max="0.3" value="0.09" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Show triangle corner labels" />
+                            <CheckBox id="showGridMinoarLines" fx:id="showCornerLabels" mnemonicParsing="false" selected="true" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Show diagram border line" />
+                            <CheckBox id="showGridMinoarLines" fx:id="showDiagramBorderLine" mnemonicParsing="false" selected="true" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Diagram boder line width" />
+                            <Slider id="gridMinorLineWidth" fx:id="diagramBorderLineWidth" max="4.0" value="2.0" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Show arrows" />
+                            <CheckBox id="showCrosshair" fx:id="showArrows" mnemonicParsing="false" selected="true" />
+                          </children>
+                        </HBox>
+                        <TextField id="labelTest" fx:id="labelMagnesium" prefWidth="269.0" />
+                        <TextField fx:id="labelSodiumPotassium" prefWidth="200.0" />
+                        <TextField fx:id="labelCalcium" prefWidth="200.0" />
+                        <TextField fx:id="labelCarbonateBicarbonate" prefWidth="200.0" />
+                        <TextField fx:id="labelChloride" prefWidth="200.0" />
+                        <TextField fx:id="labelSulfate" prefWidth="200.0" />
+                        <TextField fx:id="labelSulfateCloride" prefWidth="200.0" />
+                        <TextField fx:id="labelCalciumMagnesium" prefWidth="200.0" />
+                        <StackPane id="testsep" fx:id="sep_Crosshair" maxWidth="1.7976931348623157E308" prefHeight="16.0" />
+                        <HBox id="HBox" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Show crosshair" />
+                            <CheckBox fx:id="showCrosshair" mnemonicParsing="false" selected="true" />
+                          </children>
+                        </HBox>
+                        <StackPane id="testsep" fx:id="sep_Data" maxWidth="1.7976931348623157E308" prefHeight="16.0" />
+                        <HBox id="HBox" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Show data labels" />
+                            <CheckBox id="showCrosshair" fx:id="showDataLabels" mnemonicParsing="false" selected="true" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Ca" />
+                            <TextField fx:id="field_Ca" prefWidth="200.0" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Mg" />
+                            <TextField fx:id="field_Mg" prefWidth="200.0" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Na + K" />
+                            <TextField fx:id="field_NaK" prefWidth="200.0" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="HCO3" />
+                            <TextField fx:id="field_HCO3" prefWidth="200.0" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="SO4" />
+                            <TextField fx:id="field_SO4" prefWidth="200.0" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Cl" />
+                            <TextField fx:id="field_Cl" prefWidth="200.0" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Comment" />
+                            <TextField fx:id="field_text" prefWidth="200.0" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Color" />
+                            <ColorPicker id="datacolor" fx:id="dataColorPicker" />
+                          </children>
+                        </HBox>
+                        <Button fx:id="newRow" contentDisplay="CENTER" mnemonicParsing="false" prefWidth="150.0" text="New row" />
+                        <Button fx:id="newRandomData" mnemonicParsing="false" prefWidth="150.0" text="New random data" />
+                        <StackPane id="testsep" fx:id="sep_Grid" maxWidth="1.7976931348623157E308" prefHeight="16.0" />
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Major Tick" />
+                            <TextField fx:id="gridMajorTick" prefWidth="200.0" text="20" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Minor Tick" />
+                            <TextField fx:id="gridMinorTick" prefWidth="200.0" text="5" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Show major line" />
+                            <CheckBox id="showGridMinoarLines" fx:id="showGridMajorLines" mnemonicParsing="false" selected="true" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Major line width" />
+                            <Slider id="gridMinorLineWidth" fx:id="gridMajorLineWidth" max="4.0" value="2.0" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER_LEFT" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Show minor line" />
+                            <CheckBox fx:id="showGridMinoarLines" mnemonicParsing="false" selected="true" />
+                          </children>
+                        </HBox>
+                        <HBox id="HBox" alignment="CENTER" spacing="5.0">
+                          <children>
+                            <Label alignment="CENTER_RIGHT" minWidth="150.0" text="Minor line width" />
+                            <Slider fx:id="gridMinorLineWidth" max="4.0" value="0.5" />
+                          </children>
+                        </HBox>
+                        <StackPane id="testsep" fx:id="sep_Snapshot" maxWidth="1.7976931348623157E308" prefHeight="16.0" />
+                        <Button fx:id="saveSnapshot" maxWidth="1.7976931348623157E308" mnemonicParsing="false" prefWidth="150.0" text="Save ..." />
+                      </children>
+                    </VBox>
+                  </children>
+                </AnchorPane>
+              </content>
+            </ScrollPane>
+          </children>
+        </AnchorPane>
+        <AnchorPane id="piperAnchorPane" minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+          <children>
+            <SplitPane dividerPositions="0.7931456548347613" focusTraversable="true" orientation="VERTICAL" prefHeight="765.0" prefWidth="858.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+              <items>
+                <AnchorPane fx:id="piperAnchorPane" minHeight="0.0" minWidth="0.0" prefHeight="100.0" prefWidth="160.0" />
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="100.0" prefWidth="160.0">
+                  <children>
+                    <TableView fx:id="dataTable" prefHeight="139.0" prefWidth="856.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                      <columns>
+                        <TableColumn minWidth="75.0" prefWidth="150.0" text="Cations">
+                          <columns>
+                            <TableColumn editable="false" prefWidth="95.0" text="Ca" fx:id="col_Ca" />
+                            <TableColumn prefWidth="95.0" text="Mg" fx:id="col_Mg" />
+                            <TableColumn prefWidth="95.0" text="Na + K" fx:id="col_NaK" />
+                          </columns>
+                        </TableColumn>
+                        <TableColumn prefWidth="75.0" text="Anions">
+                          <columns>
+                            <TableColumn prefWidth="95.0" text="HCO3" fx:id="col_HCO3" />
+                            <TableColumn prefWidth="95.0" text="SO4" fx:id="col_SO4" />
+                            <TableColumn prefWidth="95.0" text="Cl" fx:id="col_Cl" />
+                          </columns>
+                        </TableColumn>
+                        <TableColumn maxWidth="10000.0" minWidth="20.0" prefWidth="230.0" text="Comment" fx:id="col_text" />
+                      </columns>
+                    </TableView>
+                  </children>
+                </AnchorPane>
+              </items>
+            </SplitPane>
+          </children>
+        </AnchorPane>
+      </items>
+    </SplitPane>
+  </children>
+</AnchorPane>
